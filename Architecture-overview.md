@@ -1,6 +1,6 @@
 ![Architecture](http://img811.imageshack.us/img811/4652/architecture.png)
 
-* MiCroDesu is using boost::asio for IPv4 and IPv6 support, and also for a TCP, UDP, ICMP and SSL stack.
+* MiCroDesu could use boost::asio for IPv4 and IPv6 support, and also for a TCP, UDP, ICMP and SSL stack.
 * On top of that layer we need to build a user space SCTP implementation which will reuse what it can reuse from boost, but possibly it will have lower level code too.
 * The Packet core layer embodies the networking layer. It will hide underlaying protocol implementations, will control connection, stream establishing, and will form each packet. This layer will also hide and control Path MTU Discovery by properly handling ICMP fragmentation needed messages, will provide means for external code to disable PMTUD for a particular connection.
 * The event layer will formulate events from incoming packages and calls all registered eventHandler callbacks in external code. External code can send packets by creating an instance of this event class, filling it, then sending it back to the eventDispatcher, which will send it to the Packet core to be transmitted over the network.
