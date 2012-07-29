@@ -1,1 +1,1 @@
-Go to https://github.com/mocsy/MiCroDesu/wiki/_pages for something to read.
+Go to ./_pages for something to read.
