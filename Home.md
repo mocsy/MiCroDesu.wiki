@@ -1,1 +1,1 @@
-Welcome to the MiCroDesu wiki!
+Go to https://github.com/mocsy/MiCroDesu/wiki/_pages for something to read.
