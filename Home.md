@@ -1,1 +1,1 @@
-Go to ./_pages for something to read.
+Go to [Pages](./_pages) for something to read.
