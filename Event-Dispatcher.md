@@ -5,3 +5,5 @@ When user code registers to a network event, it could provide an optional filter
 Theoretically the first should be faster, the second should be more flexible.
 
 When registering, an IP,  port filter should be also possible.
+
+Packets then are transformed to their relevant struct/class/array/map representation.
