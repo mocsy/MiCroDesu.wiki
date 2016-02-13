@@ -9,3 +9,4 @@
 * Re-usability
 * Unit testable
 * Standards compliance (C++ 2011 ISO/IEC 14882:2011)
+* Minimal dependencies
